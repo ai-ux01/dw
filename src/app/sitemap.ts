@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { getSiteUrl } from "@/lib/site-config";
 
+export const dynamic = "force-static";
+
 const paths = ["", "/services", "/about", "/contact", "/work", "/privacy", "/terms"] as const;
 
 export default function sitemap(): MetadataRoute.Sitemap {

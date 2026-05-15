@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { SITE_NAME } from "@/lib/site-config";
 
-export const runtime = "edge";
+export const dynamic = "force-static";
 
 export const alt = `${SITE_NAME} — Engineering, design, SEO & growth`;
 export const size = { width: 1200, height: 630 };
