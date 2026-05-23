@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 48" fill="none" role="img" aria-label="AVISOFT">
+  <g transform="translate(0 0)">
+    <path
+      d="M24 3.5L39.25 10.4V23.1C39.25 32.35 32.45 40.55 24 43.5C15.55 40.55 8.75 32.35 8.75 23.1V10.4L24 3.5Z"
+      stroke="#0F172A"
+      stroke-width="2"
+      stroke-linejoin="round"
+    />
+    <path d="M24 13.5L16.75 33.25H20.35L21.85 28.75H26.15L27.65 33.25H31.25L24 13.5Z" fill="#2563EB"/>
+    <path d="M22.05 26.25H25.95L24 21.25L22.05 26.25Z" fill="#0F172A"/>
+    <path d="M12.5 21.75H31.5" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <path
+      d="M31.5 18.25C33.85 19.35 35.25 21.45 35.25 21.75C35.25 22.05 33.85 24.15 31.5 25.25"
+      stroke="#10B981"
+      stroke-width="1.25"
+      stroke-linecap="round"
+      fill="none"
+      opacity="0.7"
+    />
+    <circle cx="33.75" cy="21.75" r="2" fill="#10B981"/>
+  </g>
+  <text
+    x="58"
+    y="31.5"
+    font-family="Inter, ui-sans-serif, system-ui, sans-serif"
+    font-size="21"
+    font-weight="700"
+    letter-spacing="0.06em"
+    fill="#0F172A"
+  >AVISOFT</text>
+</svg>
