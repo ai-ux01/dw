@@ -1,4 +1,4 @@
-# AVI Platform — Marketing Website
+# AVISOFT Platform — Marketing Website
 
 AI-first workforce, payroll & compliance infrastructure for **AVI HR Software Pvt. Ltd.**
 
@@ -15,7 +15,6 @@ AI-first workforce, payroll & compliance infrastructure for **AVI HR Software Pv
 ## Getting started
 
 ```bash
-cd avi-platform
 npm install
 npm run dev
 ```
@@ -29,17 +28,22 @@ npm run build
 npm start
 ```
 
+## Deploy (GitHub Pages)
+
+Pushes to `main` run `.github/workflows/nextjs.yml` with static export (`output: "export"`).
+
 ## Structure
 
 ```
 src/
 ├── app/              # Routes, SEO (sitemap, robots)
 ├── components/
+│   ├── brand/        # Logo system
 │   ├── layout/       # Header, Footer
 │   ├── motion/       # FadeIn, counters
 │   ├── sections/     # Homepage sections
 │   └── ui/           # Design system primitives
-├── lib/              # utils
+├── lib/              # utils, products, site config
 └── providers/        # Theme
 ```
 
@@ -49,9 +53,4 @@ src/
 - `/resources/compliance` — Compliance automation
 - `/resources/hr` — HRMS guides
 - `/enterprise` — Enterprise landing
-
-## Customize
-
-- Update `metadataBase` in `src/app/layout.tsx` with your production domain
-- Replace trust logos and case studies with real client data
-- Connect CTA links to your demo booking / trial signup flow
+- `/demo` · `/trial` — Conversion flows
