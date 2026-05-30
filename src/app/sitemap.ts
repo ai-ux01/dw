@@ -1,15 +1,23 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 import { productList } from "@/lib/products";
+import { serviceList } from "@/lib/services";
 import { resources } from "@/lib/resources";
 
 const baseUrl = site.url;
 
-const staticRoutes = ["", "/demo", "/trial", "/enterprise"];
+const staticRoutes = ["", "/demo", "/trial", "/enterprise", "/about", "/insight-knowledge", "/careers", "/csr"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const productRoutes = productList.map((p) => ({
     url: `${baseUrl}/products/${p.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly" as const,
+    priority: 0.9,
+  }));
+
+  const serviceRoutes = serviceList.map((s) => ({
+    url: `${baseUrl}/services/${s.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.9,
@@ -29,5 +37,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route === "" ? 1 : 0.9,
   }));
 
-  return [...coreRoutes, ...productRoutes, ...resourceRoutes];
+  return [...coreRoutes, ...productRoutes, ...serviceRoutes, ...resourceRoutes];
 }

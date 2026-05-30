@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { LogoMarkSvg } from "@/components/brand/logo-mark-svg";
+import { site } from "@/lib/site";
 
 type LogoVariant = "horizontal" | "icon";
 type LogoSize = "sm" | "md" | "lg";
@@ -41,7 +42,7 @@ export function Logo({
             wordmarkSize[size]
           )}
         >
-          AVISOFT
+          {site.name}
         </span>
       </span>
     );

@@ -3,29 +3,32 @@ import { Logo } from "@/components/brand/logo";
 import { site } from "@/lib/site";
 
 const footerLinks = {
-  Product: [
-    { label: "AI Payroll", href: "/products/ai-payroll" },
-    { label: "HRMS", href: "/products/hrms" },
-    { label: "KYC APIs", href: "/products/kyc-apis" },
-    { label: "Compliance", href: "/products/compliance" },
-    { label: "Analytics", href: "/products/analytics" },
+  "Software Solutions": [
+    { label: "Biometric Attendance", href: "/products/biometric-attendance" },
+    { label: "TallyPrime ERP", href: "/products/tally-prime" },
+    { label: "HRMS Solution", href: "/products/hrms" },
+    { label: "Taxation Software", href: "/products/taxation-software" },
+    { label: "School ERP", href: "/products/school-erp" },
   ],
-  Developers: [
-    { label: "API Reference", href: "/#developers" },
-    { label: "SDKs", href: "/#developers" },
-    { label: "Webhooks", href: "/#developers" },
-    { label: "Book Demo", href: "/demo" },
+  "Statutory Services": [
+    { label: "Payroll Outsourcing", href: "/services/payroll-outsourcing" },
+    { label: "EPF Issue Resolution", href: "/services/epf-resolution" },
+    { label: "Accounts Bookkeeping", href: "/services/accounts-tax" },
+    { label: "KYC APIs (AVIHRIDSYS)", href: "/products/kyc-solutions" },
+    { label: "Custom IT Development", href: "/services/development-it" },
   ],
   Company: [
-    { label: "Enterprise", href: "/enterprise" },
-    { label: "Case Studies", href: "/#case-studies" },
-    { label: "Book Demo", href: "/demo" },
-    { label: "Free Trial", href: "/trial" },
+    { label: "Our Story", href: "/about" },
+    { label: "Insight Knowledge", href: "/insight-knowledge" },
+    { label: "Careers", href: "/careers" },
+    { label: "CSR", href: "/csr" },
+    { label: "Enterprise Solutions", href: "/enterprise" },
   ],
   Resources: [
-    { label: "Payroll Guides", href: "/resources/payroll" },
-    { label: "Compliance Blog", href: "/resources/compliance" },
-    { label: "HR Playbooks", href: "/resources/hr" },
+    { label: "Matrix Device API Guide", href: "/resources/cosec-device-api" },
+    { label: "Statutory Payroll Guide", href: "/resources/payroll" },
+    { label: "Tax Compliance Blog", href: "/resources/compliance" },
+    { label: "Modern HRMS Playbook", href: "/resources/hr" },
   ],
 };
 

@@ -9,13 +9,13 @@ import { PageHeroBrand } from "@/components/layout/page-hero-brand";
 export const metadata: Metadata = {
   title: "Book a Demo",
   description:
-    "Schedule a personalized demo of AVISOFT — AI payroll, HRMS, compliance, and workforce infrastructure.",
+    "Schedule a personalized demo of AVI HR Software — HRMS, payroll, compliance, and biometrics platforms.",
 };
 
 const benefits = [
-  { icon: Video, text: "Live product walkthrough tailored to your stack" },
-  { icon: Clock, text: "30-minute session · No commitment required" },
-  { icon: Calendar, text: "Same-week scheduling for qualified teams" },
+  { icon: Video, text: "Live product walkthrough tailored to your business" },
+  { icon: Clock, text: "30-minute session · Clear commercial answers" },
+  { icon: Calendar, text: "Same-week scheduling for qualified companies" },
 ];
 
 export default function DemoPage() {
@@ -29,13 +29,11 @@ export default function DemoPage() {
               <PageHeroBrand />
               <Badge variant="glow" className="mb-4">Book Demo</Badge>
               <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-                See AVISOFT{" "}
+                See AVI HR Software{" "}
                 <span className="gradient-text">in action</span>
               </h1>
               <p className="mt-4 text-lg text-muted-foreground">
-                Talk to our team about payroll automation, compliance, KYC APIs, or
-                full workforce infrastructure. We&apos;ll show you exactly how AVISOFT
-                fits your organization.
+                Talk to our experts about time-attendance, TallyPrime systems, KYC verification APIs, EPF resolution claims, or statutory payroll outsourcing services. We will show you exactly how our solutions fit.
               </p>
               <ul className="mt-10 space-y-4">
                 {benefits.map((b) => (

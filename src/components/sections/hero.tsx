@@ -7,7 +7,7 @@ import {
   Play,
   Shield,
   Zap,
-  TrendingUp,
+  Fingerprint,
   Users,
   CheckCircle2,
 } from "lucide-react";
@@ -16,30 +16,30 @@ import { Badge } from "@/components/ui/badge";
 import { FadeIn } from "@/components/motion/fade-in";
 import { LogoMarkOnDark } from "@/components/brand/logo-mark-on-dark";
 
-const trustLogos = ["Tata", "Infosys", "Wipro", "HDFC", "Reliance", "Flipkart"];
+const trustLogos = ["Matrix COSEC", "TallyPrime", "Relyon Softech", "Pocket HRMS", "AVIHR IDSYS"];
 
 const floatingCards = [
   {
-    icon: TrendingUp,
-    title: "Payroll processed",
-    value: "₹2.4Cr",
-    sub: "This cycle",
+    icon: Fingerprint,
+    title: "COSEC Devices Installed",
+    value: "20,000+",
+    sub: "Across 25+ countries",
     position: "top-8 -left-4 lg:left-8",
     delay: 0.2,
   },
   {
     icon: CheckCircle2,
-    title: "Compliance",
+    title: "Statutory Compliance",
     value: "100%",
-    sub: "PF · ESI · TDS",
+    sub: "Challans & Return filings",
     position: "top-24 -right-2 lg:right-12",
     delay: 0.4,
   },
   {
     icon: Users,
-    title: "Workforce",
-    value: "12,480",
-    sub: "Active employees",
+    title: "Active Device Users",
+    value: "3M+",
+    sub: "Real-time updates",
     position: "bottom-16 left-4 lg:left-20",
     delay: 0.6,
   },
@@ -57,39 +57,39 @@ export function HeroSection() {
         <FadeIn className="mx-auto max-w-4xl text-center">
           <Badge variant="glow" className="mb-6">
             <Zap className="mr-1.5 h-3 w-3" />
-            AI-Powered Workforce Infrastructure
+            Enterprise Biometrics, ERP & HR Operations
           </Badge>
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-            Run Payroll, Compliance &{" "}
-            <span className="gradient-text">Workforce Operations</span> on Autopilot
+            Run Your HRMS, Payroll &{" "}
+            <span className="gradient-text">Biometric Systems</span> on Autopilot
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground sm:text-xl">
-            The operating system for modern HR. Automate payroll, compliance, KYC, and
-            workforce intelligence — built for scale, trusted by enterprises.
+            Authorized Matrix COSEC and TallyPrime partners. Centralize time-attendance,
+            GST-accounting, and statutory compliance with custom development and advisory services.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Button variant="gradient" size="xl" asChild>
               <Link href="/demo">
-                Book Demo
+                Book a Demo
                 <ArrowRight className="h-5 w-5" />
               </Link>
             </Button>
             <Button variant="outline" size="xl" asChild>
-              <Link href="/trial">
-                <Play className="h-4 w-4" />
-                Start Free Trial
+              <Link href="/about">
+                <Play className="h-4 w-4 text-primary" />
+                Our Story & Wisdom
               </Link>
             </Button>
           </div>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground">
             <span className="flex items-center gap-1.5">
               <Shield className="h-4 w-4 text-emerald-500" />
-              Enterprise-grade security
+              Matrix & Tally Authorized Partner
             </span>
             <span>·</span>
-            <span>No credit card required</span>
+            <span>100% Refund Guarantee on EPF</span>
             <span>·</span>
-            <span>Go live in 48 hours</span>
+            <span>India Compliance Ready</span>
           </div>
         </FadeIn>
 
@@ -104,18 +104,18 @@ export function HeroSection() {
                 </div>
                 <LogoMarkOnDark size="sm" className="ml-1" />
                 <span className="text-xs font-medium tracking-wide text-white/70">
-                  Command Center
+                  AVI HR Admin Portal
                 </span>
               </div>
               <div className="grid gap-4 p-6 sm:grid-cols-3">
                 {[
-                  { label: "Payroll Status", val: "Processed", color: "text-emerald-400" },
-                  { label: "Compliance Score", val: "98.7%", color: "text-blue-400" },
-                  { label: "AI Alerts", val: "2 pending", color: "text-amber-400" },
+                  { label: "Payroll Processing", val: "Legislative Sync", color: "text-emerald-400" },
+                  { label: "COSEC Attendance", val: "Direct API Push", color: "text-blue-400" },
+                  { label: "Compliance Status", val: "Audit Ready", color: "text-amber-400" },
                 ].map((item) => (
                   <div key={item.label} className="rounded-lg bg-white/5 p-4">
                     <p className="text-xs text-white/50">{item.label}</p>
-                    <p className={`mt-1 text-lg font-semibold ${item.color}`}>{item.val}</p>
+                    <p className={`mt-1 text-base font-semibold ${item.color}`}>{item.val}</p>
                   </div>
                 ))}
                 <div className="col-span-full h-32 rounded-lg bg-gradient-to-r from-indigo-500/20 via-blue-500/20 to-cyan-500/20 p-4">
@@ -148,7 +148,7 @@ export function HeroSection() {
                     <card.icon className="h-5 w-5 text-primary" />
                   </div>
                   <div>
-                    <p className="text-xs text-muted-foreground">{card.title}</p>
+                    <p className="text-xs text-muted-foreground font-semibold">{card.title}</p>
                     <p className="text-lg font-bold">{card.value}</p>
                     <p className="text-xs text-muted-foreground">{card.sub}</p>
                   </div>
@@ -159,14 +159,14 @@ export function HeroSection() {
         </FadeIn>
 
         <FadeIn delay={0.5} className="mt-16">
-          <p className="text-center text-xs font-medium uppercase tracking-widest text-muted-foreground">
-            Trusted by forward-thinking enterprises
+          <p className="text-center text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+            Our Key Product & Service Partners
           </p>
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-12 gap-y-6 opacity-60">
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-12 gap-y-6 opacity-80">
             {trustLogos.map((logo) => (
               <span
                 key={logo}
-                className="text-lg font-semibold tracking-tight text-muted-foreground"
+                className="text-lg font-bold tracking-tight text-muted-foreground bg-muted/40 px-5 py-2.5 rounded-full border border-border"
               >
                 {logo}
               </span>

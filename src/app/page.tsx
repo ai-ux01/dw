@@ -4,6 +4,8 @@ import { Footer } from "@/components/layout/footer";
 import { HeroSection } from "@/components/sections/hero";
 import { SocialProofSection } from "@/components/sections/social-proof";
 import { ProductsSection } from "@/components/sections/products";
+import { TechFocusSection } from "@/components/sections/tech-focus";
+import { IndustriesSection } from "@/components/sections/industries";
 import { AISection } from "@/components/sections/ai";
 import { DevelopersSection } from "@/components/sections/developers";
 import { SecuritySection } from "@/components/sections/security";
@@ -20,6 +22,8 @@ export default function HomePage() {
         <HeroSection />
         <SocialProofSection />
         <ProductsSection />
+        <TechFocusSection />
+        <IndustriesSection />
         <AISection />
         <DevelopersSection />
         <SecuritySection />

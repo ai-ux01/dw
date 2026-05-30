@@ -9,13 +9,13 @@ import { PageHeroBrand } from "@/components/layout/page-hero-brand";
 export const metadata: Metadata = {
   title: "Start Free Trial",
   description:
-    "Start your 14-day free trial of AVISOFT — AI payroll, HRMS, and compliance platform. No credit card required.",
+    "Experience professional enterprise HRMS, payroll, and compliance with AVI HR Software. Setup your customized dashboard.",
 };
 
 const perks = [
-  { icon: Zap, text: "14-day full platform access" },
-  { icon: Shield, text: "Enterprise security from day one" },
-  { icon: Rocket, text: "Go live in as little as 48 hours" },
+  { icon: Zap, text: "Seamless biometric attendance sync" },
+  { icon: Shield, text: "Matrix & Tally authorized partnerships" },
+  { icon: Rocket, text: "Milestone payment options with EPF guarantees" },
 ];
 
 export default function TrialPage() {
@@ -27,14 +27,13 @@ export default function TrialPage() {
           <div className="grid gap-16 lg:grid-cols-2 lg:items-start">
             <div>
               <PageHeroBrand />
-              <Badge variant="success" className="mb-4">Free Trial</Badge>
+              <Badge variant="success" className="mb-4">Get Started</Badge>
               <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-                Start your{" "}
-                <span className="gradient-text">14-day trial</span>
+                Connect with{" "}
+                <span className="gradient-text">AVI HR Software</span>
               </h1>
               <p className="mt-4 text-lg text-muted-foreground">
-                Experience AI payroll, HRMS, and compliance automation — no credit
-                card, no long contracts. Built for teams ready to move fast.
+                Provision your unified corporate dashboard — including active biometrics integration, TallyPrime Accounting, and end-to-end statutory payroll outsourcing.
               </p>
               <ul className="mt-10 space-y-4">
                 {perks.map((p) => (
@@ -48,9 +47,9 @@ export default function TrialPage() {
               </ul>
             </div>
             <div className="rounded-2xl border border-border bg-card p-8 shadow-xl">
-              <h2 className="text-xl font-semibold">Activate your trial</h2>
+              <h2 className="text-xl font-semibold">Initiate your workspace setup</h2>
               <p className="mt-1 text-sm text-muted-foreground">
-                We&apos;ll provision your workspace within one business day.
+                Fill in your details below and our service engineers will contact you within one business day.
               </p>
               <LeadForm type="trial" className="mt-8" />
             </div>

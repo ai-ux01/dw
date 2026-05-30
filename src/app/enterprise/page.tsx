@@ -8,27 +8,27 @@ import { Badge } from "@/components/ui/badge";
 import { PageHeroBrand } from "@/components/layout/page-hero-brand";
 
 export const metadata: Metadata = {
-  title: "Enterprise HR & Payroll Platform",
+  title: "Enterprise Solutions - AVI HR Software",
   description:
-    "Enterprise-grade AI workforce infrastructure with dedicated support, SSO, custom SLAs, and global scale.",
-  keywords: ["enterprise HR platform", "enterprise payroll software", "workforce infrastructure"],
+    "Enterprise-grade HRMS, biometrics (Matrix COSEC), TallyPrime configurations, and white-glove payroll outsourcing.",
+  keywords: ["enterprise HR software", "enterprise biometric systems", "payroll compliance scale"],
 };
 
 const enterpriseFeatures = [
   {
     icon: Shield,
     title: "Advanced security & compliance",
-    description: "SSO, audit logs, custom data residency, and dedicated security reviews.",
+    description: "Certified hardware, secure local or cloud HRMS setups, and strict statutory filing audits.",
   },
   {
     icon: Headphones,
-    title: "White-glove onboarding",
-    description: "Dedicated CSM, implementation team, and 24/7 priority support.",
+    title: "Dedicated corporate team",
+    description: "Assigned implementation managers, onsite biometrics configuration support, and proactive advisory.",
   },
   {
     icon: Globe,
-    title: "Global workforce ready",
-    description: "Multi-entity, multi-currency payroll with India-first statutory depth.",
+    title: "Large-scale deployments",
+    description: "Multi-site biometrics tracking, multi-company Tally ERP ledgers, and bulk KYC verification integrations.",
   },
 ];
 
@@ -42,12 +42,11 @@ export default function EnterprisePage() {
             <PageHeroBrand />
             <Badge variant="glow" className="mb-4">Enterprise</Badge>
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-              Workforce infrastructure at{" "}
+              Enterprise operations at{" "}
               <span className="gradient-text">unlimited scale</span>
             </h1>
             <p className="mt-6 text-lg text-muted-foreground">
-              For organizations with 5,000+ employees, complex compliance needs, and
-              mission-critical payroll — AVI Enterprise delivers.
+              For large organizations with multi-site operations, complex statutory rules, or large-scale biometric time-attendance needs — AVI HR Software delivers.
             </p>
             <Button variant="gradient" size="xl" className="mt-10" asChild>
               <Link href="/demo">Contact Enterprise Sales</Link>

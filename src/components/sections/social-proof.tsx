@@ -6,33 +6,33 @@ import { AnimatedCounter } from "@/components/motion/animated-counter";
 import { Card, CardContent } from "@/components/ui/card";
 
 const metrics = [
-  { value: 500, suffix: "+", label: "Enterprises onboarded" },
-  { value: 2.5, suffix: "M+", label: "Employees managed", decimals: 1 },
-  { value: 99.9, suffix: "%", label: "Payroll accuracy", decimals: 1 },
-  { value: 48, suffix: "hrs", label: "Average go-live time" },
+  { value: 600, suffix: "+", label: "Enterprise Customers" },
+  { value: 3, suffix: "M+", label: "Active Device Users" },
+  { value: 20000, suffix: "+", label: "Biometric Devices Installed" },
+  { value: 25, suffix: "+", label: "Countries Served" },
 ];
 
 const testimonials = [
   {
     quote:
-      "AVI replaced three legacy systems. Payroll that took 5 days now runs overnight — with zero compliance surprises.",
-    author: "Priya Sharma",
-    role: "CHRO",
-    company: "Series C Fintech",
-  },
-  {
-    quote:
-      "The AI compliance assistant caught statutory gaps before audit. That's enterprise-grade intelligence.",
+      "AVI manages our entire payroll processing and statutory tax filings at a fraction of the cost of an on-roll compliance employee. Form 24Q and PF return filings are now 100% stress-free.",
     author: "Rajesh Mehta",
-    role: "CFO",
-    company: "Manufacturing Conglomerate",
+    role: "Director",
+    company: "Vanguard Logistics Systems",
   },
   {
     quote:
-      "KYC APIs integrated in a week. Our onboarding velocity 3x'd without adding headcount.",
+      "As an authorized Matrix partner, AVI installed over 80 COSEC Face Recognition devices across our manufacturing units. The direct API sync automatically pushes real-time shift hours to our ERP.",
+    author: "Priya Sharma",
+    role: "Head of HR Operations",
+    company: "AeroTech Manufacturing",
+  },
+  {
+    quote:
+      "We had stuck EPF balances for over 40 employees from a legacy merger. AVI's dedicated advisors resolved every single transfer and KYC record. Their 100% refund guarantee shows real confidence.",
     author: "Ananya Reddy",
-    role: "VP People Ops",
-    company: "Global SaaS",
+    role: "VP of People & Culture",
+    company: "Symphony Software India",
   },
 ];
 
@@ -48,10 +48,10 @@ export function SocialProofSection() {
                   <AnimatedCounter
                     value={m.value}
                     suffix={m.suffix}
-                    decimals={m.decimals ?? 0}
+                    decimals={0}
                   />
                 </p>
-                <p className="mt-2 text-sm text-muted-foreground">{m.label}</p>
+                <p className="mt-2 text-sm text-muted-foreground font-medium">{m.label}</p>
               </div>
             </StaggerItem>
           ))}
@@ -59,10 +59,10 @@ export function SocialProofSection() {
 
         <FadeIn className="mt-24 text-center">
           <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">
-            Loved by HR, Finance & Founders
+            Trusted by Leaders in Every Industry
           </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            From fast-growing startups to Fortune 500 enterprises — teams ship faster with AVI.
+          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground leading-relaxed">
+            From logistics hubs and large manufacturers to high-growth software houses, businesses rely on AVI HR Software.
           </p>
         </FadeIn>
 
@@ -82,7 +82,7 @@ export function SocialProofSection() {
                   </p>
                   <div className="mt-6 border-t border-border pt-4">
                     <p className="font-semibold">{t.author}</p>
-                    <p className="text-sm text-muted-foreground">
+                    <p className="text-sm text-muted-foreground font-medium">
                       {t.role} · {t.company}
                     </p>
                   </div>
