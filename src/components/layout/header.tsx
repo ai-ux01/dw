@@ -71,7 +71,10 @@ export function Header() {
               </button>
               {openDropdown === "company" && (
                 <div className="absolute left-0 top-full pt-1">
-                  <div className="glass w-64 rounded-xl border border-border p-2 shadow-xl">
+                  <div
+                    className="glass w-64 rounded-xl border border-border p-2 shadow-xl"
+                    style={{ backgroundColor: "var(--card)" }}
+                  >
                     <Link
                       href="/about"
                       className="block rounded-lg px-3 py-2 text-sm hover:bg-muted"
@@ -128,7 +131,10 @@ export function Header() {
               </button>
               {openDropdown === "ecosystem" && (
                 <div className="absolute -left-48 top-full pt-1">
-                  <div className="glass w-[580px] rounded-2xl border border-border p-5 shadow-2xl grid grid-cols-2 gap-6">
+                  <div
+                    className="glass w-[580px] rounded-2xl border border-border p-5 shadow-2xl grid grid-cols-2 gap-6"
+                    style={{ backgroundColor: "var(--card)" }}
+                  >
                     {/* Left Column: Our Products */}
                     <div>
                       <h4 className="text-xs font-bold uppercase tracking-wider text-primary mb-3">Our Products</h4>
